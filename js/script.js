@@ -1,5 +1,5 @@
 (function(){
-  var G={usha:{g:"Respected Smt. Usha Priyadarshi Ji,",a:1},bharti:{g:"Respected Smt. Bharti Saini Ji,",a:1},sidharth:{g:"Respected Mr. Sidharth Yadav Ji,",a:2}};
+  var G={usha:{g:"Respected Smt. Usha Priyadarshi Ji,",a:1},sidharth:{g:"Respected Mr. Sidharth Yadav Ji,",a:2}};
   var guest=G[(new URLSearchParams(location.search).get("guest")||"").toLowerCase()];
   if(guest){document.getElementById("greet1").textContent=guest.g;document.getElementById("greet2").textContent=guest.g;}
 
